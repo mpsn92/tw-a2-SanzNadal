@@ -1,0 +1,519 @@
+[
+  {
+    "id": 1,
+    "tema": "Redes",
+    "pregunta": "¿Qué significa IP?",
+    "opciones": ["Internet Protocol", "Internal Process", "Integrated Port", "Internet Provider"],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "tema": "Redes",
+    "pregunta": "¿Cuántos bits tiene una dirección IPv4?",
+    "opciones": ["16", "32", "64", "128"],
+    "correcta": 1
+  },
+  {
+    "id": 3,
+    "tema": "Redes",
+    "pregunta": "¿Qué protocolo sirve para resolver nombres de dominio?",
+    "opciones": ["FTP", "SMTP", "DNS", "SSH"],
+    "correcta": 2
+  },
+  {
+    "id": 4,
+    "tema": "Redes",
+    "pregunta": "¿En qué capa del modelo OSI trabaja un router?",
+    "opciones": ["Capa 1", "Capa 2", "Capa 3", "Capa 4"],
+    "correcta": 2
+  },
+  {
+    "id": 5,
+    "tema": "Redes",
+    "pregunta": "¿Qué puerto usa HTTPS por defecto?",
+    "opciones": ["21", "80", "443", "22"],
+    "correcta": 2
+  },
+  {
+    "id": 6,
+    "tema": "Redes",
+    "pregunta": "¿Qué significa LAN?",
+    "opciones": ["Local Area Network", "Long Area Network", "Link Access Node", "Local Access Net"],
+    "correcta": 0
+  },
+  {
+    "id": 7,
+    "tema": "Redes",
+    "pregunta": "¿Cuál es una dirección MAC válida?",
+    "opciones": ["192.168.1.1", "00:1A:2B:3C:4D:5E", "2001:db8::1", "255.255.255.0"],
+    "correcta": 1
+  },
+  {
+    "id": 8,
+    "tema": "Redes",
+    "pregunta": "¿Qué comando comprueba la conectividad con un host?",
+    "opciones": ["ping", "ls", "cd", "chmod"],
+    "correcta": 0
+  },
+  {
+    "id": 9,
+    "tema": "Redes",
+    "pregunta": "¿Qué protocolo se usa para enviar correo?",
+    "opciones": ["POP3", "IMAP", "SMTP", "SNMP"],
+    "correcta": 2
+  },
+  {
+    "id": 10,
+    "tema": "Redes",
+    "pregunta": "¿Cuántos bits tiene IPv6?",
+    "opciones": ["32", "64", "128", "256"],
+    "correcta": 2
+  },
+  {
+    "id": 11,
+    "tema": "Redes",
+    "pregunta": "¿Qué dispositivo repite la señal en capa física?",
+    "opciones": ["Switch", "Hub", "Router", "Firewall"],
+    "correcta": 1
+  },
+  {
+    "id": 12,
+    "tema": "Redes",
+    "pregunta": "¿Qué significa VPN?",
+    "opciones": [
+      "Virtual Private Network",
+      "Very Personal Node",
+      "Virtual Public Net",
+      "Verified Private Node"
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 13,
+    "tema": "Redes",
+    "pregunta": "¿Qué protocolo es seguro para administración remota?",
+    "opciones": ["Telnet", "SSH", "FTP", "HTTP"],
+    "correcta": 1
+  },
+  {
+    "id": 14,
+    "tema": "Redes",
+    "pregunta": "¿Cuál es la máscara de subred por defecto de una /24?",
+    "opciones": ["255.0.0.0", "255.255.0.0", "255.255.255.0", "255.255.255.255"],
+    "correcta": 2
+  },
+  {
+    "id": 15,
+    "tema": "Redes",
+    "pregunta": "¿Qué significa DHCP?",
+    "opciones": [
+      "Dynamic Host Configuration Protocol",
+      "Data Host Control Process",
+      "Dynamic Hyper Config Port",
+      "Direct Host Connection Protocol"
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 16,
+    "tema": "Redes",
+    "pregunta": "¿Qué es el ancho de banda?",
+    "opciones": ["Latencia", "Capacidad de transmisión", "Número de puertos", "Tipo de cable"],
+    "correcta": 1
+  },
+  {
+    "id": 17,
+    "tema": "Redes",
+    "pregunta": "¿Qué cable se usa habitualmente en redes Gigabit Ethernet?",
+    "opciones": ["Coaxial", "Fibra", "Par trenzado Cat6", "Telefónico"],
+    "correcta": 2
+  },
+  {
+    "id": 18,
+    "tema": "Redes",
+    "pregunta": "¿Qué protocolo no orientado a conexión usa UDP?",
+    "opciones": [
+      "Streaming de vídeo",
+      "Transferencia bancaria",
+      "Correo certificado",
+      "Configuración DNS segura"
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 19,
+    "tema": "Redes",
+    "pregunta": "¿Qué significa WAN?",
+    "opciones": [
+      "Wireless Area Network",
+      "Wide Area Network",
+      "Wired Access Node",
+      "Web Area Network"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 20,
+    "tema": "Redes",
+    "pregunta": "¿Qué comando muestra la configuración de red en Windows?",
+    "opciones": ["ipconfig", "ifconfig", "netstat", "tracert"],
+    "correcta": 0
+  },
+
+  {
+    "id": 21,
+    "tema": "Hardware",
+    "pregunta": "¿Qué componente ejecuta las instrucciones?",
+    "opciones": ["RAM", "CPU", "GPU", "SSD"],
+    "correcta": 1
+  },
+  {
+    "id": 22,
+    "tema": "Hardware",
+    "pregunta": "¿Qué memoria es volátil?",
+    "opciones": ["SSD", "ROM", "RAM", "HDD"],
+    "correcta": 2
+  },
+  {
+    "id": 23,
+    "tema": "Hardware",
+    "pregunta": "¿Qué significa SSD?",
+    "opciones": [
+      "Solid State Drive",
+      "Secure Storage Disk",
+      "System State Device",
+      "Super Speed Drive"
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 24,
+    "tema": "Hardware",
+    "pregunta": "¿Qué interfaz conecta la tarjeta gráfica actual?",
+    "opciones": ["IDE", "PCIe", "SATA", "USB-A"],
+    "correcta": 1
+  },
+  {
+    "id": 25,
+    "tema": "Hardware",
+    "pregunta": "¿Qué fuente recomienda 80 Plus Gold?",
+    "opciones": ["Baja eficiencia", "Alta eficiencia", "Sin certificación", "Solo 12V"],
+    "correcta": 1
+  },
+  {
+    "id": 26,
+    "tema": "Hardware",
+    "pregunta": "¿Qué componente disipa calor del procesador?",
+    "opciones": ["Disipador", "Fuente", "Placa base", "Chasis"],
+    "correcta": 0
+  },
+  {
+    "id": 27,
+    "tema": "Hardware",
+    "pregunta": "¿Cuál es una frecuencia típica de RAM DDR4?",
+    "opciones": ["3200 MHz", "320 GHz", "3200 Hz", "320 MHz"],
+    "correcta": 0
+  },
+  {
+    "id": 28,
+    "tema": "Hardware",
+    "pregunta": "¿Qué significa GPU?",
+    "opciones": [
+      "General Processing Unit",
+      "Graphics Processing Unit",
+      "Global Power Unit",
+      "Graphics Power Utility"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 29,
+    "tema": "Hardware",
+    "pregunta": "¿Qué conector de vídeo transmite audio y vídeo?",
+    "opciones": ["VGA", "DVI-D", "HDMI", "PS/2"],
+    "correcta": 2
+  },
+  {
+    "id": 30,
+    "tema": "Hardware",
+    "pregunta": "¿Qué es la caché?",
+    "opciones": ["Memoria rápida cercana a la CPU", "Un tipo de disco", "Una fuente", "Un bus"],
+    "correcta": 0
+  },
+  {
+    "id": 31,
+    "tema": "Hardware",
+    "pregunta": "¿Qué significa BIOS?",
+    "opciones": [
+      "Basic Input Output System",
+      "Binary Internal Operating System",
+      "Basic Interface Output Setup",
+      "Board Input Output Sensor"
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 32,
+    "tema": "Hardware",
+    "pregunta": "¿Qué interfaz se usa para discos modernos?",
+    "opciones": ["PCIe", "SATA", "AGP", "ISA"],
+    "correcta": 1
+  },
+  {
+    "id": 33,
+    "tema": "Hardware",
+    "pregunta": "¿Qué componente convierte corriente alterna en continua?",
+    "opciones": ["Placa base", "Fuente de alimentación", "CPU", "RAM"],
+    "correcta": 1
+  },
+  {
+    "id": 34,
+    "tema": "Hardware",
+    "pregunta": "¿Qué significa RAM?",
+    "opciones": [
+      "Random Access Memory",
+      "Read Access Module",
+      "Rapid Access Memory",
+      "Random Application Memory"
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 35,
+    "tema": "Hardware",
+    "pregunta": "¿Qué periférico es de salida?",
+    "opciones": ["Teclado", "Ratón", "Monitor", "Escáner"],
+    "correcta": 2
+  },
+  {
+    "id": 36,
+    "tema": "Hardware",
+    "pregunta": "¿Qué puerto se usa para periféricos modernos?",
+    "opciones": ["USB", "Serie", "Paralelo", "PS/2"],
+    "correcta": 0
+  },
+  {
+    "id": 37,
+    "tema": "Hardware",
+    "pregunta": "¿Qué es el overclocking?",
+    "opciones": [
+      "Bajar frecuencia",
+      "Aumentar frecuencia por encima de especificaciones",
+      "Cambiar el disco",
+      "Formatear"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 38,
+    "tema": "Hardware",
+    "pregunta": "¿Qué tipo de memoria es no volátil?",
+    "opciones": ["RAM", "SSD", "Caché", "Registros"],
+    "correcta": 1
+  },
+  {
+    "id": 39,
+    "tema": "Hardware",
+    "pregunta": "¿Qué significa SATA?",
+    "opciones": ["Serial ATA", "Secure ATA", "System ATA", "Standard ATA"],
+    "correcta": 0
+  },
+  {
+    "id": 40,
+    "tema": "Hardware",
+    "pregunta": "¿Qué componente aloja la CPU?",
+    "opciones": ["Placa base", "Fuente", "Disco", "Ventilador"],
+    "correcta": 0
+  },
+
+  {
+    "id": 41,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué es un sistema operativo?",
+    "opciones": [
+      "Un programa de ofimática",
+      "Software que gestiona hardware y recursos",
+      "Un tipo de cable",
+      "Una base de datos"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 42,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Cuál es un sistema operativo libre?",
+    "opciones": ["Windows", "macOS", "Linux", "iOS"],
+    "correcta": 2
+  },
+  {
+    "id": 43,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué comando lista archivos en Linux?",
+    "opciones": ["dir", "ls", "cd", "cat"],
+    "correcta": 1
+  },
+  {
+    "id": 44,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué significa kernel?",
+    "opciones": [
+      "Núcleo del sistema operativo",
+      "Escritorio",
+      "Controlador de red",
+      "Memoria virtual"
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 45,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué sistema de archivos es nativo de Windows?",
+    "opciones": ["ext4", "NTFS", "APFS", "Btrfs"],
+    "correcta": 1
+  },
+  {
+    "id": 46,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué es un proceso?",
+    "opciones": ["Un archivo", "Un programa en ejecución", "Una carpeta", "Un usuario"],
+    "correcta": 1
+  },
+  {
+    "id": 47,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué comando cambia permisos en Linux?",
+    "opciones": ["chmod", "chown", "mv", "rm"],
+    "correcta": 0
+  },
+  {
+    "id": 48,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué es la memoria virtual?",
+    "opciones": [
+      "RAM física",
+      "Espacio en disco usado como extensión de RAM",
+      "Memoria de la GPU",
+      "Caché del navegador"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 49,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué significa GUI?",
+    "opciones": [
+      "Graphical User Interface",
+      "General User Input",
+      "Graphic Unit Interface",
+      "Global User Integration"
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 50,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué comando muestra procesos en Linux?",
+    "opciones": ["top", "ls", "pwd", "echo"],
+    "correcta": 0
+  },
+  {
+    "id": 51,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué es un driver?",
+    "opciones": [
+      "Un controlador de dispositivo",
+      "Un tipo de archivo comprimido",
+      "Una partición",
+      "Un protocolo web"
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 52,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué sistema de archivos usa Android?",
+    "opciones": ["ext4/F2FS", "NTFS", "HFS+", "ISO9660"],
+    "correcta": 0
+  },
+  {
+    "id": 53,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué significa CLI?",
+    "opciones": [
+      "Command Line Interface",
+      "Computer Logical Interface",
+      "Central Link Interface",
+      "Control Line Input"
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 54,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué hace el planificador de CPU?",
+    "opciones": [
+      "Asigna tiempo de CPU a procesos",
+      "Guarda archivos",
+      "Conecta a Internet",
+      "Dibuja ventanas"
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 55,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué es un usuario root?",
+    "opciones": [
+      "Usuario invitado",
+      "Usuario con máximos privilegios",
+      "Usuario estándar",
+      "Un grupo"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 56,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué comando crea un directorio en Linux?",
+    "opciones": ["mkdir", "touch", "rmdir", "cp"],
+    "correcta": 0
+  },
+  {
+    "id": 57,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué es el arranque (boot)?",
+    "opciones": ["Inicio del sistema operativo", "Apagado", "Formateo", "Particionado"],
+    "correcta": 0
+  },
+  {
+    "id": 58,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué significa swap?",
+    "opciones": [
+      "Espacio de intercambio en disco",
+      "Memoria caché",
+      "Sistema de archivos",
+      "Interfaz gráfica"
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 59,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué comando borra un archivo en Linux?",
+    "opciones": ["rm", "del", "erase", "mv"],
+    "correcta": 0
+  },
+  {
+    "id": 60,
+    "tema": "Sistemas Operativos",
+    "pregunta": "¿Qué es una máquina virtual?",
+    "opciones": [
+      "Un ordenador físico",
+      "Un entorno virtualizado que simula un equipo",
+      "Un cable de red",
+      "Una partición"
+    ],
+    "correcta": 1
+  }
+]
