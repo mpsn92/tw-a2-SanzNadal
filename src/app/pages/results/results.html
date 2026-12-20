@@ -1,0 +1,55 @@
+<div class="min-h-screen bg-slate-100 py-10 px-4 flex items-center justify-center">
+  <div class="max-w-2xl w-full space-y-6">
+    <!-- Tarjeta de nota -->
+    <div class="bg-white rounded-3xl shadow-xl p-8 border border-slate-200 text-center">
+      <h1 class="text-3xl font-black text-slate-900 mb-2">Resultados</h1>
+      <p class="text-sm text-slate-500 mb-6">Tema: {{ quiz.temaActual() }}</p>
+
+      <div
+        class="text-6xl font-black mb-2"
+        [class]="quiz.porcentajeFinal() >= 50 ? 'text-emerald-600' : 'text-red-600'"
+      >
+        {{ quiz.porcentajeFinal() }}%
+      </div>
+      <p class="text-lg font-bold text-slate-700">
+        {{ quiz.aciertos() }} de {{ quiz.totalPreguntas() }} respuestas correctas
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-3 justify-center mt-6">
+        <button
+          (click)="volverInicio()"
+          class="px-6 py-3 bg-slate-800 text-white font-bold rounded-xl hover:bg-slate-900 transition-colors"
+        >
+          Volver al inicio
+        </button>
+
+        <!-- Ampliación: repasar fallidas -->
+        @if (quiz.fallidas().length > 0) {
+          <button
+            (click)="repetirRepaso()"
+            class="px-6 py-3 bg-amber-500 text-white font-bold rounded-xl hover:bg-amber-600 transition-colors"
+          >
+            🔁 Repasar fallidas ({{ quiz.fallidas().length }})
+          </button>
+        }
+      </div>
+    </div>
+
+    <!-- Revisión de fallos -->
+    @if (quiz.fallidas().length > 0) {
+      <div class="bg-white rounded-3xl shadow-xl p-6 border border-slate-200">
+        <h2 class="text-lg font-black text-slate-900 mb-4">Revisión de fallos</h2>
+        <div class="space-y-4">
+          @for (fallo of quiz.fallidas(); track fallo.id) {
+            <div class="p-4 rounded-xl bg-red-50 border border-red-200">
+              <p class="font-bold text-slate-900">{{ fallo.pregunta }}</p>
+              <p class="text-sm text-emerald-700 mt-1 font-semibold">
+                Respuesta correcta: {{ fallo.opciones[fallo.correcta] }}
+              </p>
+            </div>
+          }
+        </div>
+      </div>
+    }
+  </div>
+</div>
