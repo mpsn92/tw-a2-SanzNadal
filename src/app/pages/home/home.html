@@ -1,0 +1,102 @@
+<div class="min-h-screen bg-slate-100 py-10 px-4 flex items-center justify-center">
+  <div class="max-w-2xl w-full space-y-6">
+    <div class="bg-white rounded-3xl shadow-xl p-8 border border-slate-200 text-center">
+      <h1 class="text-3xl sm:text-4xl font-black text-slate-900 mb-2">🧠 Cuestionario Tipo Test</h1>
+      <p class="text-slate-500 text-sm mb-6">
+        Elige un tema y la cantidad de preguntas para empezar.
+      </p>
+
+      <!-- Selección de tema -->
+      <div class="text-left mb-5">
+        <label class="block text-xs font-bold uppercase tracking-wide text-slate-500 mb-2"
+          >Tema</label
+        >
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+          @for (tema of quiz.temas; track tema) {
+            <button
+              type="button"
+              (click)="temaSeleccionado.set(tema)"
+              [class]="
+                temaSeleccionado() === tema
+                  ? 'px-4 py-3 rounded-xl font-bold text-sm bg-indigo-600 text-white shadow transition-all'
+                  : 'px-4 py-3 rounded-xl font-bold text-sm bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all'
+              "
+            >
+              {{ tema }}
+            </button>
+          }
+        </div>
+      </div>
+
+      <!-- Número de preguntas -->
+      <div class="text-left mb-6">
+        <label class="block text-xs font-bold uppercase tracking-wide text-slate-500 mb-2"
+          >Número de preguntas</label
+        >
+        <select
+          [ngModel]="cantidad()"
+          (ngModelChange)="cantidad.set($event)"
+          class="w-full border border-slate-300 rounded-xl px-4 py-3 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-indigo-400"
+        >
+          <option [ngValue]="5">5 preguntas</option>
+          <option [ngValue]="10">10 preguntas</option>
+          <option [ngValue]="15">15 preguntas</option>
+          <option [ngValue]="20">20 preguntas (todas)</option>
+        </select>
+      </div>
+
+      <button
+        (click)="empezar()"
+        class="w-full py-3.5 bg-indigo-600 text-white font-black rounded-xl hover:bg-indigo-700 transition-colors shadow-lg shadow-indigo-200"
+      >
+        Comenzar cuestionario
+      </button>
+
+      <!-- Ampliación: modo repaso -->
+      @if (quiz.fallidas().length > 0) {
+        <button
+          (click)="empezarRepaso()"
+          class="w-full mt-3 py-3 bg-amber-500 text-white font-bold rounded-xl hover:bg-amber-600 transition-colors"
+        >
+          🔁 Modo repaso ({{ quiz.fallidas().length }} fallidas)
+        </button>
+      }
+    </div>
+
+    <!-- Historial de partidas -->
+    <div class="bg-white rounded-3xl shadow-xl p-6 border border-slate-200">
+      <h2 class="text-lg font-black text-slate-900 mb-3">Últimas partidas</h2>
+      @if (quiz.historial().length === 0) {
+        <p class="text-sm text-slate-500">Aún no has completado ningún cuestionario.</p>
+      } @else {
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left">
+            <thead class="text-xs uppercase text-slate-500 border-b">
+              <tr>
+                <th class="py-2">Fecha</th>
+                <th class="py-2">Tema</th>
+                <th class="py-2">Aciertos</th>
+                <th class="py-2">Nota</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (item of quiz.historial(); track item.fecha) {
+                <tr class="border-b border-slate-100">
+                  <td class="py-2 text-slate-600">{{ item.fecha }}</td>
+                  <td class="py-2 font-semibold text-slate-800">{{ item.tema }}</td>
+                  <td class="py-2">{{ item.aciertos }} / {{ item.total }}</td>
+                  <td
+                    class="py-2 font-black"
+                    [class]="item.porcentaje >= 50 ? 'text-emerald-600' : 'text-red-600'"
+                  >
+                    {{ item.porcentaje }}%
+                  </td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      }
+    </div>
+  </div>
+</div>
