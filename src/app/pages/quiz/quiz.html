@@ -1,0 +1,78 @@
+@if (quiz.preguntaActual(); as pregunta) {
+  <div class="min-h-screen bg-slate-100 py-8 px-4 flex items-center justify-center">
+    <div class="max-w-2xl w-full bg-white rounded-3xl shadow-xl p-6 sm:p-8 border border-slate-200">
+      <!-- Cabecera: progreso y temporizador -->
+      <div
+        class="flex justify-between items-center mb-2 text-xs font-bold text-slate-500 uppercase"
+      >
+        <span>Pregunta {{ quiz.indiceActual() + 1 }} de {{ quiz.totalPreguntas() }}</span>
+        <span [class]="tiempoRestante() <= 5 ? 'text-red-600' : 'text-indigo-600'">
+          ⏱ {{ tiempoRestante() }}s
+        </span>
+      </div>
+
+      <!-- Barra de progreso -->
+      <div class="w-full bg-slate-200 h-2.5 rounded-full mb-6 overflow-hidden">
+        <div
+          class="bg-indigo-600 h-2.5 rounded-full transition-all duration-300"
+          [style.width.%]="quiz.progreso()"
+        ></div>
+      </div>
+
+      <!-- Pregunta -->
+      <div class="mb-2">
+        <span
+          class="text-xs font-bold uppercase tracking-wider bg-indigo-100 text-indigo-700 px-2.5 py-0.5 rounded-full"
+        >
+          {{ pregunta.tema }}
+        </span>
+      </div>
+      <h2 class="text-xl sm:text-2xl font-black text-slate-900 mb-6">{{ pregunta.pregunta }}</h2>
+
+      <!-- Opciones -->
+      <div class="space-y-3">
+        @for (opcion of pregunta.opciones; track $index) {
+          <button
+            type="button"
+            [disabled]="quiz.respondida()"
+            (click)="seleccionar($index)"
+            [class]="getClaseOpcion($index)"
+          >
+            {{ opcion }}
+          </button>
+        }
+      </div>
+
+      <!-- Mensaje tras responder y botón Siguiente -->
+      @if (quiz.respondida()) {
+        <div class="mt-6 flex flex-col sm:flex-row justify-between items-center gap-3">
+          <p
+            class="text-sm font-bold"
+            [class]="
+              quiz.respuestaSeleccionada() === pregunta.correcta
+                ? 'text-emerald-600'
+                : 'text-red-600'
+            "
+          >
+            @if (quiz.respuestaSeleccionada() === pregunta.correcta) {
+              ✅ ¡Respuesta correcta!
+            } @else if (quiz.respuestaSeleccionada() === null) {
+              ⏰ ¡Tiempo agotado! La correcta era: {{ pregunta.opciones[pregunta.correcta] }}
+            } @else {
+              ❌ Incorrecto. La correcta era: {{ pregunta.opciones[pregunta.correcta] }}
+            }
+          </p>
+
+          <button
+            (click)="siguiente()"
+            class="w-full sm:w-auto px-6 py-3 bg-indigo-600 text-white font-black rounded-xl hover:bg-indigo-700 transition-colors"
+          >
+            {{
+              quiz.indiceActual() + 1 === quiz.totalPreguntas() ? 'Ver resultados' : 'Siguiente →'
+            }}
+          </button>
+        </div>
+      }
+    </div>
+  </div>
+}
